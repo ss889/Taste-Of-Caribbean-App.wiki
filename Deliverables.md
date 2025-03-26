@@ -3,16 +3,16 @@
 
 
 Registration Page:
-Registration form with name, email, and password fields
-Form validation (password length, email format, etc)
-The submit button saves data to a database when clicked
-Button to navigate to the Login Page after registration
+* Registration form with name, email, and password fields
+* Form validation (password length, email format, etc)
+* The submit button saves data to a database when clicked
+* Button to navigate to the Login Page after registration
 
 Login Page:
-Login form with email and password fields
-Login button that authenticates users via Firebase or another service.
-Validation & error messages if login fails (wrong credentials, etc)
-Links to the registration page and forget password
+* Login form with email and password fields
+* Login button that authenticates users via Firebase or another service.
+* Validation & error messages if login fails (wrong credentials, etc)
+* Links to the registration page and forget password
 
 Home Page:
 * “Home” tab that displays a welcome message and featured items when clicked.
